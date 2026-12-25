@@ -1,0 +1,6 @@
+{
+  "appId": "com.pesquisaia.app",
+  "appName": "PesquisaIA",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
